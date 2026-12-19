@@ -14,6 +14,14 @@
   <link rel="icon" href="assets/skini-icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/skini-icon.png">
   <style>
+    @font-face {
+      font-family: "Skini Inter";
+      src: url("assets/fonts/InterVariable.woff2") format("woff2");
+      font-weight: 100 900;
+      font-style: normal;
+      font-display: swap;
+    }
+
     :root {
       color-scheme: dark;
       --bg: #080812;
@@ -43,7 +51,8 @@
       margin: 0;
       min-height: 100vh;
       overflow-x: hidden;
-      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-family: "Skini Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+      font-optical-sizing: auto;
       color: var(--text);
       background:
         radial-gradient(900px 620px at 4% -8%, rgba(97, 75, 230, .42), transparent 66%),
@@ -721,7 +730,7 @@
           <div class="release-main">
             <p class="label">Windows · версия 1.8.5</p>
             <h2 id="windows-release-title">Phone2PC-Setup-1.8.5.exe</h2>
-            <p>Установщик для Windows 10 и 11 (64‑бит) · 115 847 104 байт · 110,5 МиБ</p>
+            <p>Установщик для Windows 10 и 11 (64‑бит) · 115 847 104 байт</p>
             <div class="actions" style="margin-top: 18px;">
               <a class="btn btn-primary" href="https://github.com/Shlepotsan/skini/releases/download/v1.8.5/Phone2PC-Setup-1.8.5.exe" rel="noopener">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 20h16"/></svg>
