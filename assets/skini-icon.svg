@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 512 512">
+  <title>Скинь — иконка приложения</title>
+  <rect width="512" height="512" rx="116" fill="#5B4BC4"/>
+  <rect x="132" y="132" width="202" height="248" rx="44" fill="#FFFFFF"/>
+  <path d="M292 178 L462 256 L292 334 Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M178 190 H262" fill="none" stroke="#5B4BC4" stroke-width="17" stroke-linecap="round"/>
+  <path d="M178 232 H238" fill="none" stroke="#5B4BC4" stroke-width="17" stroke-linecap="round"/>
+  <path d="M178 274 H226" fill="none" stroke="#5B4BC4" stroke-width="17" stroke-linecap="round"/>
+</svg>
